@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: rgb(163, 213, 249);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    /* height: 900; */
+    text-align: center;
+    background-color: white;
+}
+
+.box {
+    background-color: rgb(135, 143, 235);
+    border-radius: 10px;
+    
+}
+
+img {
+    width: 200px;
+    color: white;
+}
+
+h2 {
+    font-size: 18px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+p {
+
+    text-align: center;
+}
